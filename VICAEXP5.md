@@ -11,7 +11,7 @@ To sort even numbers from a given set of numbers using a WHILE loop in an array 
 ---
 
 ##  Algorithm
-
+.
 | Step | Description |
 |------|-------------|
 | 1 | Create a **Blank VI** in LabVIEW |
