@@ -7,7 +7,7 @@ To perform Boolean operations (AND, OR, XOR, NOT, NAND) using LabVIEW.
 
 ##  Tools Required
 - National Instruments LabVIEW (any version supporting basic VI creation)
-
+.
 ---
 
 ##  Algorithm
