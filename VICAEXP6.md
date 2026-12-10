@@ -7,7 +7,7 @@ To find the maximum and minimum values (and their indices) from an array using L
 
 ##  Tools Required
 - National Instruments LabVIEW (any version supporting basic VI creation)
-
+.
 ---
 
 ##  Algorithm
