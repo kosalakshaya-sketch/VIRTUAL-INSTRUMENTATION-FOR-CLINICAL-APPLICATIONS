@@ -7,7 +7,7 @@ To acquire and analyze an ECG signal using NI ELVIS Lab VIEW.
 
 ##  Tools Required
 - National Instruments LabVIEW (any version supporting basic VI creation)
-
+.
 ---
 
 ##  Algorithm
