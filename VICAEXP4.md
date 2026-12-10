@@ -9,7 +9,7 @@ To find the sum of 'n' natural numbers using a WHILE loop in LabVIEW.
 - National Instruments LabVIEW (any version supporting basic VI creation)
 
 ---
-
+.
 ##  Algorithm
 
 | Step | Description |
